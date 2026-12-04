@@ -65,8 +65,6 @@ const SERVICES = [
   ['personal-trainer','Personal Trainer','personal trainer','SportsActivityLocation'],
   ['cycling-class','Cycling Class','cycling class','SportsActivityLocation'],
   ['spin-class','Spin Class','spin class','SportsActivityLocation'],
-  ['yoga-class','Yoga Class','yoga class','SportsActivityLocation'],
-  ['hatha-yoga','Hatha Yoga','hatha yoga','SportsActivityLocation'],
   ['hiit-class','HIIT Class','HIIT class','SportsActivityLocation'],
   ['metabolic-conditioning','Metabolic Conditioning','metabolic conditioning','SportsActivityLocation'],
   ['group-fitness','Group Fitness Classes','group fitness classes','SportsActivityLocation'],
@@ -85,7 +83,7 @@ const SERVICES = [
 ];
 
 // Intent variants applied to top services
-const TOP_SERVICES = ['gym','24-hour-gym','fitness-center','strength-training','personal-training','spin-class','yoga-class','hyrox-training','recovery-center','cold-plunge','weight-loss','nutrition-coaching'];
+const TOP_SERVICES = ['gym','24-hour-gym','fitness-center','strength-training','personal-training','spin-class','hyrox-training','recovery-center','cold-plunge','weight-loss','nutrition-coaching'];
 const INTENTS = [
   ['best','Best','best'],
   ['top','Top','top'],
@@ -230,7 +228,7 @@ ${NAV}
     <article class="pillar"><div class="pillar__num">01</div><h3 class="pillar__title">Built for ${cTerm(sTerm)}</h3><p class="pillar__body">Whether you're chasing strength, conditioning, weight loss, or just want consistent movement — every part of Armory is built around real outcomes, not vanity equipment.</p></article>
     <article class="pillar"><div class="pillar__num">02</div><h3 class="pillar__title">24-hour access</h3><p class="pillar__body">Train at 4 AM before the school run or 11 PM after the kids are down. Member fob gets you in any hour, any day.</p></article>
     <article class="pillar"><div class="pillar__num">03</div><h3 class="pillar__title">Recovery built in</h3><p class="pillar__body">Cold plunge, infrared sauna, red light therapy bed, contrast therapy — all in a private wing 20 feet from the floor.</p></article>
-    <article class="pillar"><div class="pillar__num">04</div><h3 class="pillar__title">Coached classes included</h3><p class="pillar__body">Strength, cycle, yoga, HIIT, metabolic conditioning, senior strength — all on the schedule, all included with Unlimited Classes.</p></article>
+    <article class="pillar"><div class="pillar__num">04</div><h3 class="pillar__title">Coached classes included</h3><p class="pillar__body">Strength, cycle, HIIT, metabolic conditioning, senior strength — all on the schedule, all included with Unlimited Classes.</p></article>
   </div>
 </div></section>
 
@@ -306,7 +304,7 @@ ${NAV}
 <section><div class="wrap">
   <div class="section-head reveal">
     <div><p class="eyebrow">What you get</p><h2>The whole gym, ${distance}.</h2></div>
-    <p>Strength floor, free weights, full cardio, classes (cycle, yoga, HIIT, metabolic conditioning), and a recovery wing — cold plunge, infrared sauna, red light bed, contrast therapy. All for the same monthly rate.</p>
+    <p>Strength floor, free weights, full cardio, classes (cycle, HIIT, metabolic conditioning), and a recovery wing — cold plunge, infrared sauna, red light bed, contrast therapy. All for the same monthly rate.</p>
   </div>
   <div class="pillars__grid reveal">
     <article class="pillar"><h3 class="pillar__title"><a href="/${sSlug}-${cSlug}" style="color:inherit">All ${sLabel} options</a></h3><p class="pillar__body">See every ${sTerm} program available to ${cName} residents at Armory.</p></article>
